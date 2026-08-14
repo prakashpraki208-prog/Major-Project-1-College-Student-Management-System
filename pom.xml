@@ -10,23 +10,23 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.example</groupId>
-    <artifactId>student-management</artifactId>
+    <artifactId>faculty-management</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>student-management</name>
-    <description>Major Project 1 - College Student Management System</description>
+    <name>faculty-management</name>
+    <description>Major Project 2 - College Faculty Management System</description>
     
     <properties>
         <java.version>17</java.version>
     </properties>
     
     <dependencies>
-        <!-- Spring Boot Web Starter for RESTful APIs -->
+        <!-- Spring Boot Web Starter -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
-        <!-- Spring Data JPA for ORM & Hibernate -->
+        <!-- Spring Data JPA -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
@@ -39,7 +39,7 @@
             <scope>runtime</scope>
         </dependency>
 
-        <!-- Spring Boot Starter Test -->
+        <!-- Test Starter -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>

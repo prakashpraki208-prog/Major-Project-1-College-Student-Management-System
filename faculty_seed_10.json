@@ -1,0 +1,92 @@
+[
+  {
+    "id": 201,
+    "name": "Dr. Priya Sharma",
+    "email": "priya.sharma@college.com",
+    "phoneNumber": "9876543211",
+    "department": "Computer Science",
+    "designation": "Assistant Professor",
+    "salary": 55000.0
+  },
+  {
+    "id": 202,
+    "name": "Prof. Amit Verma",
+    "email": "amit.verma@college.com",
+    "phoneNumber": "9876543230",
+    "department": "Information Technology",
+    "designation": "Assistant Professor",
+    "salary": 58000.0
+  },
+  {
+    "id": 203,
+    "name": "Dr. Neha Kulkarni",
+    "email": "neha.k@college.com",
+    "phoneNumber": "9876543231",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor",
+    "salary": 56000.0
+  },
+  {
+    "id": 204,
+    "name": "Dr. Rajesh Raman",
+    "email": "rajesh.r@college.com",
+    "phoneNumber": "9876543232",
+    "department": "Computer Science",
+    "designation": "Associate Professor",
+    "salary": 85000.0
+  },
+  {
+    "id": 205,
+    "name": "Dr. Sunita Deshmukh",
+    "email": "sunita.d@college.com",
+    "phoneNumber": "9876543233",
+    "department": "Electrical & Electronics",
+    "designation": "Associate Professor",
+    "salary": 88000.0
+  },
+  {
+    "id": 206,
+    "name": "Prof. Vikramaditya Joshi",
+    "email": "vikram.j@college.com",
+    "phoneNumber": "9876543234",
+    "department": "Mechanical Engineering",
+    "designation": "Associate Professor",
+    "salary": 87000.0
+  },
+  {
+    "id": 207,
+    "name": "Dr. S. K. Subramanian",
+    "email": "subramanian.sk@college.com",
+    "phoneNumber": "9876543235",
+    "department": "Computer Science",
+    "designation": "Professor",
+    "salary": 125000.0
+  },
+  {
+    "id": 208,
+    "name": "Dr. Manisha Banerjee",
+    "email": "manisha.b@college.com",
+    "phoneNumber": "9876543236",
+    "department": "Civil Engineering",
+    "designation": "Professor",
+    "salary": 120000.0
+  },
+  {
+    "id": 209,
+    "name": "Dr. Harish Chandra",
+    "email": "harish.chandra@college.com",
+    "phoneNumber": "9876543237",
+    "department": "Computer Science & Business Systems",
+    "designation": "HOD",
+    "salary": 150000.0
+  },
+  {
+    "id": 210,
+    "name": "Dr. Meenakshi Sundaram",
+    "email": "meenakshi.s@college.com",
+    "phoneNumber": "9876543238",
+    "department": "Electronics & Communication",
+    "designation": "HOD",
+    "salary": 155000.0
+  }
+]
