@@ -1,0 +1,235 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-0000-4000-8000-000000000000",
+    "name": "All College Major Projects (Master Collection)",
+    "description": "Master Postman Collection containing all 3 Spring Boot Major Practice Projects (Student, Faculty, and Placement Management Systems).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Project 1 - Student Management (001-019)",
+      "item": [
+        {
+          "name": "Get All Students",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/students",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["students"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add Student",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 101,\n  \"name\": \"Rahul Sharma\",\n  \"email\": \"rahul@gmail.com\",\n  \"phoneNumber\": \"9876543210\",\n  \"department\": \"CSBS\",\n  \"year\": 3,\n  \"cgpa\": 8.5\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/students",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["students"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Project 2 - Faculty Management (020-039)",
+      "item": [
+        {
+          "name": "Get All Faculty",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/faculty",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["faculty"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add Faculty",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 201,\n  \"name\": \"Dr. Priya Sharma\",\n  \"email\": \"priya@college.com\",\n  \"phoneNumber\": \"9876543211\",\n  \"department\": \"Computer Science\",\n  \"designation\": \"Assistant Professor\",\n  \"salary\": 55000\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/faculty",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["faculty"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Project 3 - Placement Management (040-052, 400-404, 406)",
+      "item": [
+        {
+          "name": "Module 1 - Students",
+          "item": [
+            {
+              "name": "Get All Students",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8080/placement/students",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "8080",
+                  "path": ["placement", "students"]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Add Student",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"id\": 101,\n  \"name\": \"Arun Kumar\",\n  \"email\": \"arun@gmail.com\",\n  \"phoneNumber\": \"9876543210\",\n  \"department\": \"CSBS\",\n  \"cgpa\": 8.7,\n  \"graduationYear\": 2027\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:8080/placement/students",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "8080",
+                  "path": ["placement", "students"]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Module 2 - Companies",
+          "item": [
+            {
+              "name": "Get All Companies",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8080/placement/companies",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "8080",
+                  "path": ["placement", "companies"]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Add Company",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"id\": 301,\n  \"name\": \"ABC Technologies\",\n  \"email\": \"hr@abc.com\",\n  \"location\": \"Bangalore\",\n  \"packageOffered\": 6.5,\n  \"jobRole\": \"Java Developer\"\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:8080/placement/companies",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "8080",
+                  "path": ["placement", "companies"]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Module 3 - Placement Drives",
+          "item": [
+            {
+              "name": "Get All Drives",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8080/placement/drives",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "8080",
+                  "path": ["placement", "drives"]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Add Drive",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"id\": 501,\n  \"companyName\": \"ABC Technologies\",\n  \"driveDate\": \"2026-09-10\",\n  \"jobRole\": \"Java Developer\",\n  \"eligibilityCGPA\": 7.5,\n  \"location\": \"Bangalore\"\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:8080/placement/drives",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "8080",
+                  "path": ["placement", "drives"]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

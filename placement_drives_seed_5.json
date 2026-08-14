@@ -1,0 +1,42 @@
+[
+  {
+    "id": 501,
+    "companyName": "ABC Technologies",
+    "driveDate": "2026-09-10",
+    "jobRole": "Java Developer",
+    "eligibilityCGPA": 7.5,
+    "location": "Bangalore"
+  },
+  {
+    "id": 502,
+    "companyName": "Infosys Cloud Labs",
+    "driveDate": "2026-09-18",
+    "jobRole": "Software Engineer",
+    "eligibilityCGPA": 7.0,
+    "location": "Hyderabad"
+  },
+  {
+    "id": 503,
+    "companyName": "Tata Consultancy Services",
+    "driveDate": "2026-09-25",
+    "jobRole": "Systems Engineer",
+    "eligibilityCGPA": 6.5,
+    "location": "Chennai"
+  },
+  {
+    "id": 504,
+    "companyName": "Google India",
+    "driveDate": "2026-10-05",
+    "jobRole": "Associate Software Engineer",
+    "eligibilityCGPA": 8.5,
+    "location": "Bangalore"
+  },
+  {
+    "id": 505,
+    "companyName": "Microsoft IDC",
+    "driveDate": "2026-10-15",
+    "jobRole": "Software Development Engineer",
+    "eligibilityCGPA": 8.5,
+    "location": "Hyderabad"
+  }
+]

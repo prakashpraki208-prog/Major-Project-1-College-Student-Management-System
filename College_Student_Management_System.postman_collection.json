@@ -1,0 +1,51 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-0001-4000-8000-000000000001",
+    "name": "Major Project 1 - College Student Management System",
+    "description": "Postman collection for Major Project 1: College Student Management System (Roll No 001-019).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Students",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/students",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["students"]
+        },
+        "description": "Retrieves all registered students from MySQL database via repository.findAll()"
+      },
+      "response": []
+    },
+    {
+      "name": "Add Student",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 101,\n  \"name\": \"Rahul Sharma\",\n  \"email\": \"rahul@gmail.com\",\n  \"phoneNumber\": \"9876543210\",\n  \"department\": \"CSBS\",\n  \"year\": 3,\n  \"cgpa\": 8.5\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/students",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["students"]
+        },
+        "description": "Accepts student JSON via @RequestBody and saves it into MySQL using repository.save(student)"
+      },
+      "response": []
+    }
+  ]
+}

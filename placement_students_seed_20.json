@@ -1,0 +1,182 @@
+[
+  {
+    "id": 101,
+    "name": "Arun Kumar",
+    "email": "arun@gmail.com",
+    "phoneNumber": "9876543210",
+    "department": "CSBS",
+    "cgpa": 8.7,
+    "graduationYear": 2027
+  },
+  {
+    "id": 102,
+    "name": "Bhavya Sri",
+    "email": "bhavya.sri@gmail.com",
+    "phoneNumber": "9876543211",
+    "department": "CSE",
+    "cgpa": 9.1,
+    "graduationYear": 2026
+  },
+  {
+    "id": 103,
+    "name": "Chirag Singhal",
+    "email": "chirag.s@gmail.com",
+    "phoneNumber": "9876543212",
+    "department": "IT",
+    "cgpa": 8.2,
+    "graduationYear": 2026
+  },
+  {
+    "id": 104,
+    "name": "Deepika Padukone",
+    "email": "deepika.p@gmail.com",
+    "phoneNumber": "9876543213",
+    "department": "ECE",
+    "cgpa": 8.9,
+    "graduationYear": 2027
+  },
+  {
+    "id": 105,
+    "name": "Eshwar Varma",
+    "email": "eshwar.v@gmail.com",
+    "phoneNumber": "9876543214",
+    "department": "EEE",
+    "cgpa": 7.9,
+    "graduationYear": 2026
+  },
+  {
+    "id": 106,
+    "name": "Farhan Akhtar",
+    "email": "farhan.a@gmail.com",
+    "phoneNumber": "9876543215",
+    "department": "CSE",
+    "cgpa": 8.8,
+    "graduationYear": 2027
+  },
+  {
+    "id": 107,
+    "name": "Gayathri Devi",
+    "email": "gayathri.d@gmail.com",
+    "phoneNumber": "9876543216",
+    "department": "CSBS",
+    "cgpa": 9.4,
+    "graduationYear": 2027
+  },
+  {
+    "id": 108,
+    "name": "Harish Patel",
+    "email": "harish.p@gmail.com",
+    "phoneNumber": "9876543217",
+    "department": "Mechanical",
+    "cgpa": 7.5,
+    "graduationYear": 2026
+  },
+  {
+    "id": 109,
+    "name": "Indu Lekha",
+    "email": "indu.l@gmail.com",
+    "phoneNumber": "9876543218",
+    "department": "Civil",
+    "cgpa": 8.0,
+    "graduationYear": 2026
+  },
+  {
+    "id": 110,
+    "name": "Jitendra Joshi",
+    "email": "jitendra.j@gmail.com",
+    "phoneNumber": "9876543219",
+    "department": "AI & DS",
+    "cgpa": 8.6,
+    "graduationYear": 2027
+  },
+  {
+    "id": 111,
+    "name": "Keerthi Suresh",
+    "email": "keerthi.s@gmail.com",
+    "phoneNumber": "9876543220",
+    "department": "CSE",
+    "cgpa": 9.0,
+    "graduationYear": 2026
+  },
+  {
+    "id": 112,
+    "name": "Lokesh Rahul",
+    "email": "lokesh.r@gmail.com",
+    "phoneNumber": "9876543221",
+    "department": "IT",
+    "cgpa": 8.3,
+    "graduationYear": 2027
+  },
+  {
+    "id": 113,
+    "name": "Mansi Parekh",
+    "email": "mansi.p@gmail.com",
+    "phoneNumber": "9876543222",
+    "department": "ECE",
+    "cgpa": 8.5,
+    "graduationYear": 2026
+  },
+  {
+    "id": 114,
+    "name": "Naveen Polishetty",
+    "email": "naveen.p@gmail.com",
+    "phoneNumber": "9876543223",
+    "department": "CSBS",
+    "cgpa": 8.1,
+    "graduationYear": 2027
+  },
+  {
+    "id": 115,
+    "name": "Oviya Helen",
+    "email": "oviya.h@gmail.com",
+    "phoneNumber": "9876543224",
+    "department": "AI & DS",
+    "cgpa": 9.3,
+    "graduationYear": 2027
+  },
+  {
+    "id": 116,
+    "name": "Pranav Mohan",
+    "email": "pranav.m@gmail.com",
+    "phoneNumber": "9876543225",
+    "department": "EEE",
+    "cgpa": 7.8,
+    "graduationYear": 2026
+  },
+  {
+    "id": 117,
+    "name": "Qadir Hussain",
+    "email": "qadir.h@gmail.com",
+    "phoneNumber": "9876543226",
+    "department": "CSE",
+    "cgpa": 8.4,
+    "graduationYear": 2026
+  },
+  {
+    "id": 118,
+    "name": "Radhika Merchant",
+    "email": "radhika.m@gmail.com",
+    "phoneNumber": "9876543227",
+    "department": "CSBS",
+    "cgpa": 9.6,
+    "graduationYear": 2027
+  },
+  {
+    "id": 119,
+    "name": "Suresh Raina",
+    "email": "suresh.r@gmail.com",
+    "phoneNumber": "9876543228",
+    "department": "Mechanical",
+    "cgpa": 7.7,
+    "graduationYear": 2026
+  },
+  {
+    "id": 120,
+    "name": "Trisha Krishnan",
+    "email": "trisha.k@gmail.com",
+    "phoneNumber": "9876543229",
+    "department": "CSE",
+    "cgpa": 9.2,
+    "graduationYear": 2026
+  }
+]

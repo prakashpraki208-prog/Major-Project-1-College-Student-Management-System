@@ -1,0 +1,51 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-0002-4000-8000-000000000002",
+    "name": "Major Project 2 - College Faculty Management System",
+    "description": "Postman collection for Major Project 2: College Faculty Management System (Roll No 020-039).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Faculty",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/faculty",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["faculty"]
+        },
+        "description": "Retrieves all faculty members from the database."
+      },
+      "response": []
+    },
+    {
+      "name": "Add Faculty",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 201,\n  \"name\": \"Dr. Priya Sharma\",\n  \"email\": \"priya@college.com\",\n  \"phoneNumber\": \"9876543211\",\n  \"department\": \"Computer Science\",\n  \"designation\": \"Assistant Professor\",\n  \"salary\": 55000\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/faculty",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["faculty"]
+        },
+        "description": "Accepts faculty details using @RequestBody and saves them into MySQL."
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 301,
+    "name": "ABC Technologies",
+    "email": "hr@abctech.com",
+    "location": "Bangalore",
+    "packageOffered": 6.5,
+    "jobRole": "Java Developer"
+  },
+  {
+    "id": 302,
+    "name": "Infosys Cloud Labs",
+    "email": "careers@infosys.com",
+    "location": "Hyderabad",
+    "packageOffered": 7.2,
+    "jobRole": "Software Engineer"
+  },
+  {
+    "id": 303,
+    "name": "Tata Consultancy Services",
+    "email": "campus@tcs.com",
+    "location": "Chennai",
+    "packageOffered": 5.8,
+    "jobRole": "Systems Engineer"
+  },
+  {
+    "id": 304,
+    "name": "Google India",
+    "email": "university-recruitment@google.com",
+    "location": "Bangalore",
+    "packageOffered": 24.0,
+    "jobRole": "Associate Software Engineer"
+  },
+  {
+    "id": 305,
+    "name": "Microsoft IDC",
+    "email": "campus-india@microsoft.com",
+    "location": "Hyderabad",
+    "packageOffered": 21.5,
+    "jobRole": "Software Development Engineer"
+  }
+]
