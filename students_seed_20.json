@@ -1,0 +1,182 @@
+[
+  {
+    "id": 101,
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@gmail.com",
+    "phoneNumber": "9876543210",
+    "department": "CSBS",
+    "year": 3,
+    "cgpa": 8.5
+  },
+  {
+    "id": 102,
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@gmail.com",
+    "phoneNumber": "9876543211",
+    "department": "CSE",
+    "year": 4,
+    "cgpa": 9.2
+  },
+  {
+    "id": 103,
+    "name": "Rohan Verma",
+    "email": "rohan.verma@gmail.com",
+    "phoneNumber": "9876543212",
+    "department": "IT",
+    "year": 2,
+    "cgpa": 7.8
+  },
+  {
+    "id": 104,
+    "name": "Sneha Patel",
+    "email": "sneha.patel@gmail.com",
+    "phoneNumber": "9876543213",
+    "department": "ECE",
+    "year": 3,
+    "cgpa": 8.9
+  },
+  {
+    "id": 105,
+    "name": "Vikram Singh",
+    "email": "vikram.singh@gmail.com",
+    "phoneNumber": "9876543214",
+    "department": "EEE",
+    "year": 4,
+    "cgpa": 8.1
+  },
+  {
+    "id": 106,
+    "name": "Pooja Hegde",
+    "email": "pooja.hegde@gmail.com",
+    "phoneNumber": "9876543215",
+    "department": "CSBS",
+    "year": 1,
+    "cgpa": 8.7
+  },
+  {
+    "id": 107,
+    "name": "Aditya Rao",
+    "email": "aditya.rao@gmail.com",
+    "phoneNumber": "9876543216",
+    "department": "Mechanical",
+    "year": 2,
+    "cgpa": 7.4
+  },
+  {
+    "id": 108,
+    "name": "Meera Nair",
+    "email": "meera.nair@gmail.com",
+    "phoneNumber": "9876543217",
+    "department": "Civil",
+    "year": 3,
+    "cgpa": 8.3
+  },
+  {
+    "id": 109,
+    "name": "Karthik Raja",
+    "email": "karthik.raja@gmail.com",
+    "phoneNumber": "9876543218",
+    "department": "CSE",
+    "year": 4,
+    "cgpa": 9.5
+  },
+  {
+    "id": 110,
+    "name": "Divya Krishnan",
+    "email": "divya.k@gmail.com",
+    "phoneNumber": "9876543219",
+    "department": "AI & DS",
+    "year": 2,
+    "cgpa": 9.0
+  },
+  {
+    "id": 111,
+    "name": "Gautam Menon",
+    "email": "gautam.m@gmail.com",
+    "phoneNumber": "9876543220",
+    "department": "CSBS",
+    "year": 3,
+    "cgpa": 7.9
+  },
+  {
+    "id": 112,
+    "name": "Tanvi Joshi",
+    "email": "tanvi.j@gmail.com",
+    "phoneNumber": "9876543221",
+    "department": "CSE",
+    "year": 1,
+    "cgpa": 8.6
+  },
+  {
+    "id": 113,
+    "name": "Manish Gupta",
+    "email": "manish.gupta@gmail.com",
+    "phoneNumber": "9876543222",
+    "department": "ECE",
+    "year": 4,
+    "cgpa": 8.0
+  },
+  {
+    "id": 114,
+    "name": "Ritu Sen",
+    "email": "ritu.sen@gmail.com",
+    "phoneNumber": "9876543223",
+    "department": "IT",
+    "year": 3,
+    "cgpa": 8.4
+  },
+  {
+    "id": 115,
+    "name": "Siddharth Roy",
+    "email": "siddharth.roy@gmail.com",
+    "phoneNumber": "9876543224",
+    "department": "AI & DS",
+    "year": 2,
+    "cgpa": 8.8
+  },
+  {
+    "id": 116,
+    "name": "Kavya Reddy",
+    "email": "kavya.reddy@gmail.com",
+    "phoneNumber": "9876543225",
+    "department": "CSBS",
+    "year": 4,
+    "cgpa": 9.1
+  },
+  {
+    "id": 117,
+    "name": "Arjun Das",
+    "email": "arjun.das@gmail.com",
+    "phoneNumber": "9876543226",
+    "department": "Mechanical",
+    "year": 3,
+    "cgpa": 7.6
+  },
+  {
+    "id": 118,
+    "name": "Bhavna Mishra",
+    "email": "bhavna.m@gmail.com",
+    "phoneNumber": "9876543227",
+    "department": "Civil",
+    "year": 2,
+    "cgpa": 8.2
+  },
+  {
+    "id": 119,
+    "name": "Varun Kapoor",
+    "email": "varun.k@gmail.com",
+    "phoneNumber": "9876543228",
+    "department": "EEE",
+    "year": 1,
+    "cgpa": 8.5
+  },
+  {
+    "id": 120,
+    "name": "Ishita Saxena",
+    "email": "ishita.s@gmail.com",
+    "phoneNumber": "9876543229",
+    "department": "CSE",
+    "year": 4,
+    "cgpa": 9.3
+  }
+]
